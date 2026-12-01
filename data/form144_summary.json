@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-28T04:33:39Z",
-  "totalFilings": 719,
-  "filings7d": 27,
-  "filings30d": 154,
-  "filings90d": 343,
-  "totalValue": 8497701151.22,
+  "updated": "2026-12-01T11:30:13Z",
+  "totalFilings": 697,
+  "filings7d": 14,
+  "filings30d": 143,
+  "filings90d": 327,
+  "totalValue": 8498206581.22,
   "uniqueCompanies": 64,
   "topCompanies": [
     [
@@ -27,7 +27,7 @@
       "SNOW",
       {
         "total": 626286728.8199999,
-        "count": 57,
+        "count": 54,
         "name": "Snowflake Inc"
       }
     ],
@@ -35,7 +35,7 @@
       "PLTR",
       {
         "total": 338076715.49,
-        "count": 22,
+        "count": 21,
         "name": "Palantir Technologies"
       }
     ],
@@ -51,7 +51,7 @@
       "ABNB",
       {
         "total": 270828575.57,
-        "count": 48,
+        "count": 44,
         "name": "Airbnb Inc"
       }
     ],
@@ -59,7 +59,7 @@
       "AMD",
       {
         "total": 228259405.60999998,
-        "count": 21,
+        "count": 20,
         "name": "AMD Inc"
       }
     ],
@@ -67,7 +67,7 @@
       "HOOD",
       {
         "total": 193938770.04,
-        "count": 27,
+        "count": 24,
         "name": "Robinhood Markets"
       }
     ],
@@ -82,8 +82,8 @@
     [
       "META",
       {
-        "total": 127468054.0,
-        "count": 35,
+        "total": 128393085.0,
+        "count": 34,
         "name": "Meta Platforms Inc"
       }
     ]
