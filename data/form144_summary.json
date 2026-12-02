@@ -1,20 +1,12 @@
 {
-  "updated": "2026-12-01T11:30:13Z",
-  "totalFilings": 697,
-  "filings7d": 14,
-  "filings30d": 143,
-  "filings90d": 327,
-  "totalValue": 8498206581.22,
+  "updated": "2026-12-02T18:03:59Z",
+  "totalFilings": 704,
+  "filings7d": 19,
+  "filings30d": 153,
+  "filings90d": 334,
+  "totalValue": 4559141542.41,
   "uniqueCompanies": 64,
   "topCompanies": [
-    [
-      "AMZN",
-      {
-        "total": 4191800668.87,
-        "count": 19,
-        "name": "Amazon.com Inc"
-      }
-    ],
     [
       "LLY",
       {
@@ -26,17 +18,25 @@
     [
       "SNOW",
       {
-        "total": 626286728.8199999,
-        "count": 54,
+        "total": 644141428.8199999,
+        "count": 56,
         "name": "Snowflake Inc"
       }
     ],
     [
       "PLTR",
       {
-        "total": 338076715.49,
-        "count": 21,
+        "total": 357729344.0,
+        "count": 23,
         "name": "Palantir Technologies"
+      }
+    ],
+    [
+      "ABNB",
+      {
+        "total": 315071104.73,
+        "count": 44,
+        "name": "Airbnb Inc"
       }
     ],
     [
@@ -45,14 +45,6 @@
         "total": 275802629.82,
         "count": 16,
         "name": "Broadcom Inc"
-      }
-    ],
-    [
-      "ABNB",
-      {
-        "total": 270828575.57,
-        "count": 44,
-        "name": "Airbnb Inc"
       }
     ],
     [
@@ -66,8 +58,8 @@
     [
       "HOOD",
       {
-        "total": 193938770.04,
-        "count": 24,
+        "total": 216361296.18,
+        "count": 25,
         "name": "Robinhood Markets"
       }
     ],
@@ -82,22 +74,21 @@
     [
       "META",
       {
-        "total": 128393085.0,
+        "total": 128112305.0,
         "count": 34,
         "name": "Meta Platforms Inc"
+      }
+    ],
+    [
+      "AMZN",
+      {
+        "total": 118100668.87,
+        "count": 19,
+        "name": "Amazon.com Inc"
       }
     ]
   ],
   "topInsiders": [
-    [
-      "Jeffrey P. Bezos",
-      {
-        "total": 4073700000.0,
-        "count": 1,
-        "ticker": "AMZN",
-        "company": "Amazon.com Inc"
-      }
-    ],
     [
       "Lilly Endowment, Inc.",
       {
@@ -144,21 +135,21 @@
       }
     ],
     [
-      "Dageville Benoit",
+      "Shyam Sankar",
       {
-        "total": 127217000.0,
-        "count": 8,
-        "ticker": "SNOW",
-        "company": "Snowflake Inc"
+        "total": 143916338.2,
+        "count": 5,
+        "ticker": "PLTR",
+        "company": "Palantir Technologies"
       }
     ],
     [
-      "Shyam Sankar",
+      "Dageville Benoit",
       {
-        "total": 124497603.39999999,
-        "count": 4,
-        "ticker": "PLTR",
-        "company": "Palantir Technologies"
+        "total": 142117000.0,
+        "count": 9,
+        "ticker": "SNOW",
+        "company": "Snowflake Inc"
       }
     ],
     [
@@ -178,19 +169,18 @@
         "ticker": "AXP",
         "company": "American Express"
       }
+    ],
+    [
+      "Chesky Brian",
+      {
+        "total": 95750662.53999999,
+        "count": 2,
+        "ticker": "ABNB",
+        "company": "Airbnb Inc"
+      }
     ]
   ],
   "topFilings": [
-    {
-      "ticker": "AMZN",
-      "company": "Amazon.com Inc",
-      "insiderName": "Jeffrey P. Bezos",
-      "shares": 15000000,
-      "approxPrice": 271.58,
-      "totalValue": 4073700000.0,
-      "fileDate": "2026-08-03",
-      "relationship": "Director"
-    },
     {
       "ticker": "LLY",
       "company": "Eli Lilly",
@@ -369,6 +359,16 @@
       "approxPrice": 156.67,
       "totalValue": 47001000.0,
       "fileDate": "2026-11-19",
+      "relationship": "Officer"
+    },
+    {
+      "ticker": "ABNB",
+      "company": "Airbnb Inc",
+      "insiderName": "Chesky Brian",
+      "shares": 242310,
+      "approxPrice": 182.59,
+      "totalValue": 44242529.16,
+      "fileDate": "2026-12-01",
       "relationship": "Officer"
     },
     {
