@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-02T18:03:59Z",
-  "totalFilings": 704,
+  "updated": "2026-12-03T22:02:09Z",
+  "totalFilings": 699,
   "filings7d": 19,
-  "filings30d": 153,
-  "filings90d": 334,
-  "totalValue": 4559141542.41,
+  "filings30d": 137,
+  "filings90d": 333,
+  "totalValue": 4562050684.06,
   "uniqueCompanies": 64,
   "topCompanies": [
     [
@@ -19,7 +19,7 @@
       "SNOW",
       {
         "total": 644141428.8199999,
-        "count": 56,
+        "count": 55,
         "name": "Snowflake Inc"
       }
     ],
@@ -35,7 +35,7 @@
       "ABNB",
       {
         "total": 315071104.73,
-        "count": 44,
+        "count": 42,
         "name": "Airbnb Inc"
       }
     ],
@@ -58,8 +58,8 @@
     [
       "HOOD",
       {
-        "total": 216361296.18,
-        "count": 25,
+        "total": 217269428.4,
+        "count": 26,
         "name": "Robinhood Markets"
       }
     ],
