@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-05T04:06:16Z",
-  "totalFilings": 701,
-  "filings7d": 16,
-  "filings30d": 127,
-  "filings90d": 330,
-  "totalValue": 4596345631.74,
+  "updated": "2026-12-08T08:04:17Z",
+  "totalFilings": 689,
+  "filings7d": 19,
+  "filings30d": 121,
+  "filings90d": 326,
+  "totalValue": 4592456124.06,
   "uniqueCompanies": 64,
   "topCompanies": [
     [
       "LLY",
       {
         "total": 1135425620.0,
-        "count": 9,
+        "count": 8,
         "name": "Eli Lilly"
       }
     ],
     [
       "SNOW",
       {
-        "total": 687708510.8199999,
+        "total": 688361310.8199999,
         "count": 57,
         "name": "Snowflake Inc"
       }
@@ -35,7 +35,7 @@
       "ABNB",
       {
         "total": 315071104.73,
-        "count": 42,
+        "count": 40,
         "name": "Airbnb Inc"
       }
     ],
@@ -51,7 +51,7 @@
       "AMD",
       {
         "total": 228259405.60999998,
-        "count": 20,
+        "count": 19,
         "name": "AMD Inc"
       }
     ],
@@ -74,8 +74,8 @@
     [
       "META",
       {
-        "total": 128112305.0,
-        "count": 34,
+        "total": 129048317.0,
+        "count": 35,
         "name": "Meta Platforms Inc"
       }
     ],
