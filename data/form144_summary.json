@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-08T08:04:17Z",
-  "totalFilings": 689,
-  "filings7d": 19,
-  "filings30d": 121,
-  "filings90d": 326,
-  "totalValue": 4592456124.06,
+  "updated": "2026-12-09T07:30:08Z",
+  "totalFilings": 688,
+  "filings7d": 12,
+  "filings30d": 123,
+  "filings90d": 322,
+  "totalValue": 4591319901.61,
   "uniqueCompanies": 64,
   "topCompanies": [
     [
@@ -59,7 +59,7 @@
       "HOOD",
       {
         "total": 217269428.4,
-        "count": 26,
+        "count": 25,
         "name": "Robinhood Markets"
       }
     ],
