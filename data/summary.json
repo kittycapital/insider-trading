@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-09T07:26:44Z",
+  "updated": "2026-12-10T11:01:17Z",
   "buyCount": 24,
-  "sellCount": 1384,
+  "sellCount": 1387,
   "buyVal": 54192729.95,
-  "sellVal": 4626290201.61,
+  "sellVal": 4627681577.56,
   "uniqueSymbols": 68,
   "topBuyStocks": [
     [
@@ -330,14 +330,14 @@
       "Consumer",
       {
         "buys": 17904167.880000003,
-        "sells": 1209625113.3379
+        "sells": 1210999597.6939
       }
     ],
     [
       "Healthcare",
       {
         "buys": 2960109.9000000004,
-        "sells": 411663708.02650017
+        "sells": 411680599.6265002
       }
     ],
     [

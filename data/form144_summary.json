@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-09T07:30:08Z",
-  "totalFilings": 688,
-  "filings7d": 12,
-  "filings30d": 123,
-  "filings90d": 322,
-  "totalValue": 4591319901.61,
+  "updated": "2026-12-10T11:04:36Z",
+  "totalFilings": 690,
+  "filings7d": 14,
+  "filings30d": 117,
+  "filings90d": 318,
+  "totalValue": 4588954153.25,
   "uniqueCompanies": 64,
   "topCompanies": [
     [
@@ -18,8 +18,8 @@
     [
       "SNOW",
       {
-        "total": 688361310.8199999,
-        "count": 57,
+        "total": 690057962.1199999,
+        "count": 59,
         "name": "Snowflake Inc"
       }
     ],
