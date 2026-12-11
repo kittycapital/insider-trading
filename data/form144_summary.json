@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-10T11:04:36Z",
-  "totalFilings": 690,
-  "filings7d": 14,
-  "filings30d": 117,
-  "filings90d": 318,
-  "totalValue": 4588954153.25,
+  "updated": "2026-12-11T11:58:44Z",
+  "totalFilings": 692,
+  "filings7d": 13,
+  "filings30d": 112,
+  "filings90d": 316,
+  "totalValue": 4579699207.27,
   "uniqueCompanies": 64,
   "topCompanies": [
     [
@@ -18,15 +18,15 @@
     [
       "SNOW",
       {
-        "total": 690057962.1199999,
-        "count": 59,
+        "total": 690349423.1999999,
+        "count": 60,
         "name": "Snowflake Inc"
       }
     ],
     [
       "PLTR",
       {
-        "total": 357236158.88,
+        "total": 351780708.88,
         "count": 23,
         "name": "Palantir Technologies"
       }
