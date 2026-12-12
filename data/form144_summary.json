@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-11T11:58:44Z",
-  "totalFilings": 692,
-  "filings7d": 13,
-  "filings30d": 112,
-  "filings90d": 316,
-  "totalValue": 4579699207.27,
+  "updated": "2026-12-12T12:08:38Z",
+  "totalFilings": 698,
+  "filings7d": 17,
+  "filings30d": 118,
+  "filings90d": 322,
+  "totalValue": 4416211530.02,
   "uniqueCompanies": 64,
   "topCompanies": [
     [
@@ -18,8 +18,8 @@
     [
       "SNOW",
       {
-        "total": 690349423.1999999,
-        "count": 60,
+        "total": 664424181.87,
+        "count": 61,
         "name": "Snowflake Inc"
       }
     ],
@@ -29,14 +29,6 @@
         "total": 351780708.88,
         "count": 23,
         "name": "Palantir Technologies"
-      }
-    ],
-    [
-      "ABNB",
-      {
-        "total": 315071104.73,
-        "count": 40,
-        "name": "Airbnb Inc"
       }
     ],
     [
@@ -50,17 +42,25 @@
     [
       "AMD",
       {
-        "total": 228259405.60999998,
-        "count": 19,
+        "total": 231430331.36,
+        "count": 20,
         "name": "AMD Inc"
       }
     ],
     [
       "HOOD",
       {
-        "total": 217269428.4,
-        "count": 25,
+        "total": 222269474.4,
+        "count": 26,
         "name": "Robinhood Markets"
+      }
+    ],
+    [
+      "ABNB",
+      {
+        "total": 169530090.05000004,
+        "count": 40,
+        "name": "Airbnb Inc"
       }
     ],
     [
@@ -117,15 +117,6 @@
       }
     ],
     [
-      "Blecharczyk Nathan",
-      {
-        "total": 215851458.35,
-        "count": 16,
-        "ticker": "ABNB",
-        "company": "Airbnb Inc"
-      }
-    ],
-    [
       "Alexander Karp",
       {
         "total": 185840591.7,
@@ -153,6 +144,15 @@
       }
     ],
     [
+      "Blecharczyk Nathan",
+      {
+        "total": 123237397.05,
+        "count": 15,
+        "ticker": "ABNB",
+        "company": "Airbnb Inc"
+      }
+    ],
+    [
       "Vladimir Tenev",
       {
         "total": 103025602.32000001,
@@ -171,12 +171,12 @@
       }
     ],
     [
-      "Chesky Brian",
+      "Lisa Su",
       {
-        "total": 95750662.53999999,
-        "count": 2,
-        "ticker": "ABNB",
-        "company": "Airbnb Inc"
+        "total": 81450850.0,
+        "count": 3,
+        "ticker": "AMD",
+        "company": "AMD Inc"
       }
     ]
   ],
@@ -252,16 +252,6 @@
       "relationship": "Director"
     },
     {
-      "ticker": "ABNB",
-      "company": "Airbnb Inc",
-      "insiderName": "Blecharczyk Nathan",
-      "shares": 531000,
-      "approxPrice": 174.41,
-      "totalValue": 92614061.3,
-      "fileDate": "2026-08-07",
-      "relationship": "Officer"
-    },
-    {
       "ticker": "PLTR",
       "company": "Palantir Technologies",
       "insiderName": "Alexander Karp",
@@ -332,16 +322,6 @@
       "relationship": "Nonprofit founded by Jeffrey P. Bezos"
     },
     {
-      "ticker": "ABNB",
-      "company": "Airbnb Inc",
-      "insiderName": "Chesky Brian",
-      "shares": 295000,
-      "approxPrice": 174.6,
-      "totalValue": 51508133.38,
-      "fileDate": "2026-08-07",
-      "relationship": "Officer"
-    },
-    {
       "ticker": "PLTR",
       "company": "Palantir Technologies",
       "insiderName": "Shyam Sankar",
@@ -380,6 +360,26 @@
       "totalValue": 43893267.25,
       "fileDate": "2026-09-01",
       "relationship": "Director"
+    },
+    {
+      "ticker": "HOOD",
+      "company": "Robinhood Markets",
+      "insiderName": "Vladimir Tenev",
+      "shares": 375000,
+      "approxPrice": 112.74,
+      "totalValue": 42277500.0,
+      "fileDate": "2026-10-05",
+      "relationship": "Director"
+    },
+    {
+      "ticker": "DIS",
+      "company": "Walt Disney",
+      "insiderName": "Robert A Iger",
+      "shares": 321694,
+      "approxPrice": 122.82,
+      "totalValue": 39510360.57,
+      "fileDate": "2026-11-18",
+      "relationship": "Officer"
     }
   ]
 }
