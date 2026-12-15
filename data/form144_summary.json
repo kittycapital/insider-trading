@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-12T12:08:38Z",
-  "totalFilings": 698,
-  "filings7d": 17,
-  "filings30d": 118,
+  "updated": "2026-12-15T16:27:36Z",
+  "totalFilings": 686,
+  "filings7d": 29,
+  "filings30d": 117,
   "filings90d": 322,
-  "totalValue": 4416211530.02,
+  "totalValue": 4793651769.54,
   "uniqueCompanies": 64,
   "topCompanies": [
     [
       "LLY",
       {
-        "total": 1135425620.0,
+        "total": 1121154200.0,
         "count": 8,
         "name": "Eli Lilly"
       }
@@ -18,9 +18,17 @@
     [
       "SNOW",
       {
-        "total": 664424181.87,
-        "count": 61,
+        "total": 647778783.45,
+        "count": 59,
         "name": "Snowflake Inc"
+      }
+    ],
+    [
+      "AVGO",
+      {
+        "total": 552510979.86,
+        "count": 15,
+        "name": "Broadcom Inc"
       }
     ],
     [
@@ -32,18 +40,10 @@
       }
     ],
     [
-      "AVGO",
-      {
-        "total": 275802629.82,
-        "count": 16,
-        "name": "Broadcom Inc"
-      }
-    ],
-    [
       "AMD",
       {
-        "total": 231430331.36,
-        "count": 20,
+        "total": 231362442.11,
+        "count": 19,
         "name": "AMD Inc"
       }
     ],
@@ -51,40 +51,40 @@
       "HOOD",
       {
         "total": 222269474.4,
-        "count": 26,
+        "count": 25,
         "name": "Robinhood Markets"
       }
     ],
     [
       "ABNB",
       {
-        "total": 169530090.05000004,
+        "total": 198278040.74000004,
         "count": 40,
         "name": "Airbnb Inc"
+      }
+    ],
+    [
+      "GILD",
+      {
+        "total": 179753710.29999998,
+        "count": 20,
+        "name": "Gilead Sciences"
       }
     ],
     [
       "AXP",
       {
         "total": 140042040.12,
-        "count": 5,
+        "count": 4,
         "name": "American Express"
       }
     ],
     [
       "META",
       {
-        "total": 129048317.0,
+        "total": 129038822.0,
         "count": 35,
         "name": "Meta Platforms Inc"
-      }
-    ],
-    [
-      "AMZN",
-      {
-        "total": 118100668.87,
-        "count": 19,
-        "name": "Amazon.com Inc"
       }
     ]
   ],
@@ -99,21 +99,21 @@
       }
     ],
     [
+      "D95Gt, Llc",
+      {
+        "total": 450009716.51,
+        "count": 2,
+        "ticker": "AVGO",
+        "company": "Broadcom Inc"
+      }
+    ],
+    [
       "Slootman Frank",
       {
         "total": 380391979.66,
         "count": 7,
         "ticker": "SNOW",
         "company": "Snowflake Inc"
-      }
-    ],
-    [
-      "D95Gt, Llc",
-      {
-        "total": 225004972.58,
-        "count": 1,
-        "ticker": "AVGO",
-        "company": "Broadcom Inc"
       }
     ],
     [
@@ -137,8 +137,8 @@
     [
       "Dageville Benoit",
       {
-        "total": 142117000.0,
-        "count": 9,
+        "total": 125332000.0,
+        "count": 8,
         "ticker": "SNOW",
         "company": "Snowflake Inc"
       }
@@ -162,21 +162,21 @@
       }
     ],
     [
+      "Gilead Sciences, Inc.",
+      {
+        "total": 99999992.96,
+        "count": 1,
+        "ticker": "GILD",
+        "company": "Gilead Sciences"
+      }
+    ],
+    [
       "Stephen J Squeri",
       {
         "total": 99448587.06,
         "count": 1,
         "ticker": "AXP",
         "company": "American Express"
-      }
-    ],
-    [
-      "Lisa Su",
-      {
-        "total": 81450850.0,
-        "count": 3,
-        "ticker": "AMD",
-        "company": "AMD Inc"
       }
     ]
   ],
@@ -220,6 +220,26 @@
       "totalValue": 225004972.58,
       "fileDate": "2026-09-23",
       "relationship": "Affiliate"
+    },
+    {
+      "ticker": "AVGO",
+      "company": "Broadcom Inc",
+      "insiderName": "D95Gt, Llc",
+      "shares": 631624,
+      "approxPrice": 356.23,
+      "totalValue": 225004743.93,
+      "fileDate": "2026-12-14",
+      "relationship": "Affiliate"
+    },
+    {
+      "ticker": "GILD",
+      "company": "Gilead Sciences",
+      "insiderName": "Gilead Sciences, Inc.",
+      "shares": 5896226,
+      "approxPrice": 16.96,
+      "totalValue": 99999992.96,
+      "fileDate": "2026-12-14",
+      "relationship": "10% Stockholder"
     },
     {
       "ticker": "AXP",
@@ -360,26 +380,6 @@
       "totalValue": 43893267.25,
       "fileDate": "2026-09-01",
       "relationship": "Director"
-    },
-    {
-      "ticker": "HOOD",
-      "company": "Robinhood Markets",
-      "insiderName": "Vladimir Tenev",
-      "shares": 375000,
-      "approxPrice": 112.74,
-      "totalValue": 42277500.0,
-      "fileDate": "2026-10-05",
-      "relationship": "Director"
-    },
-    {
-      "ticker": "DIS",
-      "company": "Walt Disney",
-      "insiderName": "Robert A Iger",
-      "shares": 321694,
-      "approxPrice": 122.82,
-      "totalValue": 39510360.57,
-      "fileDate": "2026-11-18",
-      "relationship": "Officer"
     }
   ]
 }
