@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-15T16:27:36Z",
-  "totalFilings": 686,
-  "filings7d": 29,
-  "filings30d": 117,
-  "filings90d": 322,
-  "totalValue": 4793651769.54,
+  "updated": "2026-12-16T10:06:56Z",
+  "totalFilings": 697,
+  "filings7d": 42,
+  "filings30d": 132,
+  "filings90d": 330,
+  "totalValue": 4720520914.64,
   "uniqueCompanies": 64,
   "topCompanies": [
     [
@@ -19,7 +19,7 @@
       "SNOW",
       {
         "total": 647778783.45,
-        "count": 59,
+        "count": 58,
         "name": "Snowflake Inc"
       }
     ],
@@ -42,15 +42,15 @@
     [
       "AMD",
       {
-        "total": 231362442.11,
-        "count": 19,
+        "total": 248276535.65,
+        "count": 21,
         "name": "AMD Inc"
       }
     ],
     [
       "HOOD",
       {
-        "total": 222269474.4,
+        "total": 218046150.03,
         "count": 25,
         "name": "Robinhood Markets"
       }
@@ -58,16 +58,16 @@
     [
       "ABNB",
       {
-        "total": 198278040.74000004,
-        "count": 40,
+        "total": 208140885.41000003,
+        "count": 41,
         "name": "Airbnb Inc"
       }
     ],
     [
       "GILD",
       {
-        "total": 179753710.29999998,
-        "count": 20,
+        "total": 179811458.49999997,
+        "count": 21,
         "name": "Gilead Sciences"
       }
     ],
@@ -146,8 +146,8 @@
     [
       "Blecharczyk Nathan",
       {
-        "total": 123237397.05,
-        "count": 15,
+        "total": 116462360.14999999,
+        "count": 13,
         "ticker": "ABNB",
         "company": "Airbnb Inc"
       }
@@ -312,16 +312,6 @@
       "relationship": "Director"
     },
     {
-      "ticker": "CVX",
-      "company": "Chevron Corp",
-      "insiderName": "Michael Wirth",
-      "shares": 317100,
-      "approxPrice": 200.46,
-      "totalValue": 63566849.01,
-      "fileDate": "2026-08-14",
-      "relationship": "Officer"
-    },
-    {
       "ticker": "SNOW",
       "company": "Snowflake Inc",
       "insiderName": "Slootman Frank",
@@ -379,6 +369,16 @@
       "approxPrice": 507.29,
       "totalValue": 43893267.25,
       "fileDate": "2026-09-01",
+      "relationship": "Director"
+    },
+    {
+      "ticker": "HOOD",
+      "company": "Robinhood Markets",
+      "insiderName": "Vladimir Tenev",
+      "shares": 375000,
+      "approxPrice": 112.74,
+      "totalValue": 42277500.0,
+      "fileDate": "2026-10-05",
       "relationship": "Director"
     }
   ]
