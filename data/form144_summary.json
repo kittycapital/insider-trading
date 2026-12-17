@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-16T10:06:56Z",
-  "totalFilings": 697,
-  "filings7d": 42,
-  "filings30d": 132,
-  "filings90d": 330,
-  "totalValue": 4720520914.64,
+  "updated": "2026-12-17T03:02:48Z",
+  "totalFilings": 703,
+  "filings7d": 45,
+  "filings30d": 127,
+  "filings90d": 333,
+  "totalValue": 4711255133.5,
   "uniqueCompanies": 64,
   "topCompanies": [
     [
@@ -18,8 +18,8 @@
     [
       "SNOW",
       {
-        "total": 647778783.45,
-        "count": 58,
+        "total": 650967642.75,
+        "count": 60,
         "name": "Snowflake Inc"
       }
     ],
@@ -42,7 +42,7 @@
     [
       "AMD",
       {
-        "total": 248276535.65,
+        "total": 240552848.15,
         "count": 21,
         "name": "AMD Inc"
       }
@@ -66,7 +66,7 @@
     [
       "GILD",
       {
-        "total": 179811458.49999997,
+        "total": 175957550.64999998,
         "count": 21,
         "name": "Gilead Sciences"
       }
@@ -110,8 +110,8 @@
     [
       "Slootman Frank",
       {
-        "total": 380391979.66,
-        "count": 7,
+        "total": 382737144.66,
+        "count": 8,
         "ticker": "SNOW",
         "company": "Snowflake Inc"
       }
