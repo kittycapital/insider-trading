@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-17T03:02:48Z",
-  "totalFilings": 703,
-  "filings7d": 45,
-  "filings30d": 127,
-  "filings90d": 333,
-  "totalValue": 4711255133.5,
+  "updated": "2026-12-18T01:59:53Z",
+  "totalFilings": 707,
+  "filings7d": 47,
+  "filings30d": 121,
+  "filings90d": 336,
+  "totalValue": 4712587688.24,
   "uniqueCompanies": 64,
   "topCompanies": [
     [
@@ -34,8 +34,8 @@
     [
       "PLTR",
       {
-        "total": 351780708.88,
-        "count": 23,
+        "total": 353427348.88,
+        "count": 24,
         "name": "Palantir Technologies"
       }
     ],
@@ -50,8 +50,8 @@
     [
       "HOOD",
       {
-        "total": 218046150.03,
-        "count": 25,
+        "total": 218124574.43,
+        "count": 26,
         "name": "Robinhood Markets"
       }
     ],
