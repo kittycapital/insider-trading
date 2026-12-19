@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-18T01:59:53Z",
-  "totalFilings": 707,
-  "filings7d": 47,
-  "filings30d": 121,
-  "filings90d": 336,
-  "totalValue": 4712587688.24,
+  "updated": "2026-12-19T01:55:07Z",
+  "totalFilings": 708,
+  "filings7d": 42,
+  "filings30d": 113,
+  "filings90d": 337,
+  "totalValue": 4614445688.24,
   "uniqueCompanies": 64,
   "topCompanies": [
     [
@@ -18,7 +18,7 @@
     [
       "SNOW",
       {
-        "total": 650967642.75,
+        "total": 552825642.75,
         "count": 60,
         "name": "Snowflake Inc"
       }
@@ -110,8 +110,8 @@
     [
       "Slootman Frank",
       {
-        "total": 382737144.66,
-        "count": 8,
+        "total": 284595144.66,
+        "count": 7,
         "ticker": "SNOW",
         "company": "Snowflake Inc"
       }
@@ -256,16 +256,6 @@
       "company": "Snowflake Inc",
       "insiderName": "Slootman Frank",
       "shares": 300000,
-      "approxPrice": 327.14,
-      "totalValue": 98142000.0,
-      "fileDate": "2026-08-18",
-      "relationship": "Director"
-    },
-    {
-      "ticker": "SNOW",
-      "company": "Snowflake Inc",
-      "insiderName": "Slootman Frank",
-      "shares": 300000,
       "approxPrice": 316.43,
       "totalValue": 94930165.97,
       "fileDate": "2026-10-19",
@@ -380,6 +370,16 @@
       "totalValue": 42277500.0,
       "fileDate": "2026-10-05",
       "relationship": "Director"
+    },
+    {
+      "ticker": "DIS",
+      "company": "Walt Disney",
+      "insiderName": "Robert A Iger",
+      "shares": 321694,
+      "approxPrice": 122.82,
+      "totalValue": 39510360.57,
+      "fileDate": "2026-11-18",
+      "relationship": "Officer"
     }
   ]
 }
