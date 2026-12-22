@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-19T01:55:07Z",
-  "totalFilings": 708,
-  "filings7d": 42,
-  "filings30d": 113,
-  "filings90d": 337,
-  "totalValue": 4614445688.24,
+  "updated": "2026-12-22T03:44:11Z",
+  "totalFilings": 700,
+  "filings7d": 34,
+  "filings30d": 109,
+  "filings90d": 325,
+  "totalValue": 4635038245.96,
   "uniqueCompanies": 64,
   "topCompanies": [
     [
@@ -16,19 +16,19 @@
       }
     ],
     [
-      "SNOW",
+      "AVGO",
       {
-        "total": 552825642.75,
-        "count": 60,
-        "name": "Snowflake Inc"
+        "total": 563840586.86,
+        "count": 14,
+        "name": "Broadcom Inc"
       }
     ],
     [
-      "AVGO",
+      "SNOW",
       {
-        "total": 552510979.86,
-        "count": 15,
-        "name": "Broadcom Inc"
+        "total": 554835146.28,
+        "count": 59,
+        "name": "Snowflake Inc"
       }
     ],
     [
@@ -59,7 +59,7 @@
       "ABNB",
       {
         "total": 208140885.41000003,
-        "count": 41,
+        "count": 39,
         "name": "Airbnb Inc"
       }
     ],
@@ -74,7 +74,7 @@
     [
       "AXP",
       {
-        "total": 140042040.12,
+        "total": 137069131.18,
         "count": 4,
         "name": "American Express"
       }
@@ -82,8 +82,8 @@
     [
       "META",
       {
-        "total": 129038822.0,
-        "count": 35,
+        "total": 130101672.0,
+        "count": 36,
         "name": "Meta Platforms Inc"
       }
     ]
