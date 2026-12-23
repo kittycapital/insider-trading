@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-22T03:44:11Z",
-  "totalFilings": 700,
-  "filings7d": 34,
-  "filings30d": 109,
-  "filings90d": 325,
-  "totalValue": 4635038245.96,
+  "updated": "2026-12-23T03:06:43Z",
+  "totalFilings": 699,
+  "filings7d": 21,
+  "filings30d": 112,
+  "filings90d": 323,
+  "totalValue": 4609884676.44,
   "uniqueCompanies": 64,
   "topCompanies": [
     [
@@ -19,15 +19,15 @@
       "AVGO",
       {
         "total": 563840586.86,
-        "count": 14,
+        "count": 13,
         "name": "Broadcom Inc"
       }
     ],
     [
       "SNOW",
       {
-        "total": 554835146.28,
-        "count": 59,
+        "total": 555604069.05,
+        "count": 60,
         "name": "Snowflake Inc"
       }
     ],
@@ -48,19 +48,19 @@
       }
     ],
     [
-      "HOOD",
-      {
-        "total": 218124574.43,
-        "count": 26,
-        "name": "Robinhood Markets"
-      }
-    ],
-    [
       "ABNB",
       {
         "total": 208140885.41000003,
-        "count": 39,
+        "count": 38,
         "name": "Airbnb Inc"
+      }
+    ],
+    [
+      "HOOD",
+      {
+        "total": 187071304.31,
+        "count": 26,
+        "name": "Robinhood Markets"
       }
     ],
     [
@@ -153,15 +153,6 @@
       }
     ],
     [
-      "Vladimir Tenev",
-      {
-        "total": 103025602.32000001,
-        "count": 3,
-        "ticker": "HOOD",
-        "company": "Robinhood Markets"
-      }
-    ],
-    [
       "Gilead Sciences, Inc.",
       {
         "total": 99999992.96,
@@ -177,6 +168,15 @@
         "count": 1,
         "ticker": "AXP",
         "company": "American Express"
+      }
+    ],
+    [
+      "Lisa Su",
+      {
+        "total": 97790850.0,
+        "count": 4,
+        "ticker": "AMD",
+        "company": "AMD Inc"
       }
     ]
   ],
