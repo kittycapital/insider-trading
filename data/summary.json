@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-23T03:02:52Z",
+  "updated": "2026-12-24T03:00:57Z",
   "buyCount": 23,
-  "sellCount": 1457,
+  "sellCount": 1459,
   "buyVal": 52247599.95,
-  "sellVal": 3970406244.15,
+  "sellVal": 3982093565.82,
   "uniqueSymbols": 69,
   "topBuyStocks": [
     [
@@ -368,7 +368,7 @@
       "Industrials",
       {
         "buys": 2837939.7,
-        "sells": 78855583.58010003
+        "sells": 90542905.25010005
       }
     ],
     [
