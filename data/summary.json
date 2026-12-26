@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-25T02:53:40Z",
+  "updated": "2026-12-26T02:44:29Z",
   "buyCount": 23,
-  "sellCount": 1473,
+  "sellCount": 1464,
   "buyVal": 52247599.95,
-  "sellVal": 4013598754.62,
+  "sellVal": 4009856923.33,
   "uniqueSymbols": 69,
   "topBuyStocks": [
     [
@@ -53,8 +53,8 @@
     [
       "AVGO",
       {
-        "total": 547058388.638,
-        "count": 58
+        "total": 546459472.928,
+        "count": 57
       }
     ],
     [
@@ -333,7 +333,7 @@
       "Technology",
       {
         "buys": 27393804.8496,
-        "sells": 2063054619.7993999
+        "sells": 2059312788.5094
       }
     ],
     [
