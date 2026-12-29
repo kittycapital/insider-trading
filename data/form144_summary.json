@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-26T02:47:24Z",
-  "totalFilings": 700,
-  "filings7d": 16,
-  "filings30d": 96,
-  "filings90d": 326,
-  "totalValue": 4665823079.2,
+  "updated": "2026-12-29T04:37:05Z",
+  "totalFilings": 689,
+  "filings7d": 12,
+  "filings30d": 94,
+  "filings90d": 323,
+  "totalValue": 4679472911.08,
   "uniqueCompanies": 64,
   "topCompanies": [
     [
@@ -19,15 +19,15 @@
       "AVGO",
       {
         "total": 578642136.86,
-        "count": 15,
+        "count": 14,
         "name": "Broadcom Inc"
       }
     ],
     [
       "SNOW",
       {
-        "total": 560526146.9000001,
-        "count": 60,
+        "total": 562172994.9000001,
+        "count": 59,
         "name": "Snowflake Inc"
       }
     ],
@@ -42,9 +42,17 @@
     [
       "AMD",
       {
-        "total": 240552848.15,
+        "total": 231500198.98000002,
         "count": 21,
         "name": "AMD Inc"
+      }
+    ],
+    [
+      "ABNB",
+      {
+        "total": 228132539.45999998,
+        "count": 37,
+        "name": "Airbnb Inc"
       }
     ],
     [
@@ -53,14 +61,6 @@
         "total": 218124574.43,
         "count": 26,
         "name": "Robinhood Markets"
-      }
-    ],
-    [
-      "ABNB",
-      {
-        "total": 208140885.41000003,
-        "count": 37,
-        "name": "Airbnb Inc"
       }
     ],
     [
@@ -82,7 +82,7 @@
     [
       "META",
       {
-        "total": 130101672.0,
+        "total": 131165651.0,
         "count": 36,
         "name": "Meta Platforms Inc"
       }
@@ -153,6 +153,15 @@
       }
     ],
     [
+      "Chesky Brian",
+      {
+        "total": 109273082.53999999,
+        "count": 4,
+        "ticker": "ABNB",
+        "company": "Airbnb Inc"
+      }
+    ],
+    [
       "Vladimir Tenev",
       {
         "total": 103025602.32000001,
@@ -168,15 +177,6 @@
         "count": 1,
         "ticker": "GILD",
         "company": "Gilead Sciences"
-      }
-    ],
-    [
-      "Stephen J Squeri",
-      {
-        "total": 99448587.06,
-        "count": 1,
-        "ticker": "AXP",
-        "company": "American Express"
       }
     ]
   ],
