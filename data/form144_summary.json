@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-29T04:37:05Z",
-  "totalFilings": 689,
-  "filings7d": 12,
-  "filings30d": 94,
-  "filings90d": 323,
-  "totalValue": 4679472911.08,
+  "updated": "2026-12-30T03:17:30Z",
+  "totalFilings": 681,
+  "filings7d": 11,
+  "filings30d": 96,
+  "filings90d": 324,
+  "totalValue": 4691991246.91,
   "uniqueCompanies": 64,
   "topCompanies": [
     [
@@ -27,7 +27,7 @@
       "SNOW",
       {
         "total": 562172994.9000001,
-        "count": 59,
+        "count": 57,
         "name": "Snowflake Inc"
       }
     ],
@@ -35,8 +35,16 @@
       "PLTR",
       {
         "total": 353427348.88,
-        "count": 24,
+        "count": 23,
         "name": "Palantir Technologies"
+      }
+    ],
+    [
+      "ABNB",
+      {
+        "total": 246012268.29,
+        "count": 36,
+        "name": "Airbnb Inc"
       }
     ],
     [
@@ -48,18 +56,10 @@
       }
     ],
     [
-      "ABNB",
-      {
-        "total": 228132539.45999998,
-        "count": 37,
-        "name": "Airbnb Inc"
-      }
-    ],
-    [
       "HOOD",
       {
         "total": 218124574.43,
-        "count": 26,
+        "count": 23,
         "name": "Robinhood Markets"
       }
     ],
@@ -82,7 +82,7 @@
     [
       "META",
       {
-        "total": 131165651.0,
+        "total": 125232340.0,
         "count": 36,
         "name": "Meta Platforms Inc"
       }
@@ -135,6 +135,15 @@
       }
     ],
     [
+      "Chesky Brian",
+      {
+        "total": 127152811.36999999,
+        "count": 5,
+        "ticker": "ABNB",
+        "company": "Airbnb Inc"
+      }
+    ],
+    [
       "Dageville Benoit",
       {
         "total": 125332000.0,
@@ -148,15 +157,6 @@
       {
         "total": 116462360.14999999,
         "count": 13,
-        "ticker": "ABNB",
-        "company": "Airbnb Inc"
-      }
-    ],
-    [
-      "Chesky Brian",
-      {
-        "total": 109273082.53999999,
-        "count": 4,
         "ticker": "ABNB",
         "company": "Airbnb Inc"
       }
