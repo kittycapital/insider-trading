@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-30T03:17:30Z",
-  "totalFilings": 681,
-  "filings7d": 11,
-  "filings30d": 96,
-  "filings90d": 324,
-  "totalValue": 4691991246.91,
+  "updated": "2026-12-31T03:24:38Z",
+  "totalFilings": 685,
+  "filings7d": 9,
+  "filings30d": 99,
+  "filings90d": 318,
+  "totalValue": 4691357175.89,
   "uniqueCompanies": 64,
   "topCompanies": [
     [
@@ -26,24 +26,24 @@
     [
       "SNOW",
       {
-        "total": 562172994.9000001,
-        "count": 57,
+        "total": 563658556.9000001,
+        "count": 58,
         "name": "Snowflake Inc"
       }
     ],
     [
       "PLTR",
       {
-        "total": 353427348.88,
-        "count": 23,
+        "total": 354397430.44,
+        "count": 24,
         "name": "Palantir Technologies"
       }
     ],
     [
       "ABNB",
       {
-        "total": 246012268.29,
-        "count": 36,
+        "total": 252203324.42999998,
+        "count": 37,
         "name": "Airbnb Inc"
       }
     ],
@@ -82,7 +82,7 @@
     [
       "META",
       {
-        "total": 125232340.0,
+        "total": 120853156.0,
         "count": 36,
         "name": "Meta Platforms Inc"
       }
@@ -137,8 +137,8 @@
     [
       "Chesky Brian",
       {
-        "total": 127152811.36999999,
-        "count": 5,
+        "total": 133343867.50999999,
+        "count": 6,
         "ticker": "ABNB",
         "company": "Airbnb Inc"
       }
