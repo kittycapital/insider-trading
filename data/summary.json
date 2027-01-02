@@ -1,9 +1,9 @@
 {
-  "updated": "2027-01-01T03:29:29Z",
+  "updated": "2027-01-02T03:03:52Z",
   "buyCount": 23,
-  "sellCount": 1462,
+  "sellCount": 1452,
   "buyVal": 52247599.95,
-  "sellVal": 3998644845.06,
+  "sellVal": 3995539023.22,
   "uniqueSymbols": 69,
   "topBuyStocks": [
     [
@@ -333,7 +333,7 @@
       "Technology",
       {
         "buys": 27393804.8496,
-        "sells": 2062845115.9812999
+        "sells": 2059847294.1476998
       }
     ],
     [
@@ -354,7 +354,7 @@
       "Financials",
       {
         "buys": 0,
-        "sells": 340291368.8335001
+        "sells": 340183368.8335001
       }
     ],
     [
